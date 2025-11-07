@@ -1,0 +1,10 @@
+/* Base style for incident row */
+.incident-row {
+    transition: background-color 0.3s ease; /* Smooth transition for hover effect */
+  }
+  
+  /* Hover effect for incident row */
+  .incident-row:hover {
+    background-color: #e0eb47; /* Light blue background on hover */
+  }
+  

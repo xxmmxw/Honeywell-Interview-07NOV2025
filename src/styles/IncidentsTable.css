@@ -1,0 +1,32 @@
+/* Remove default table borders/spacings */
+table {
+  width: 100%;           /* Make table span the container width, optional */
+  border-collapse: collapse; /* Merge cell borders */
+  background-color: #2b2b2b; /* Ensure the table itself is dark */
+}
+
+/* Table Header */
+table thead {
+  background-color: #3a3a3a; /* Slightly lighter or darker for contrast */
+}
+
+/* Table Header Cells */
+table th {
+  color: #f3f1f1;         /* White text for header */
+  text-align: left;       /* Left-align header text */
+  padding: 0.75rem;       /* Some padding */
+  border: none;           /* Remove any default border */
+}
+
+/* Table Body Cells */
+table td {
+  color: #ffffff;         /* White text */
+  padding: 0.75rem;
+  border: none;           /* Remove column lines */
+  border-bottom: 1px solid #444; /* Optional subtle row separator */
+}
+
+/* Hover Effect on Rows (Optional) */
+table tbody tr:hover {
+  background-color: #3a3a3a;
+}

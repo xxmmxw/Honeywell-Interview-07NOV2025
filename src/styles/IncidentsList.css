@@ -1,0 +1,24 @@
+/* Container for the list */
+.incidents-list {
+  background-color: #2b2b2b;
+  color: #ffffff;
+  list-style: none;   /* Remove default bullet points */
+  margin: 0;
+  padding: 0;
+}
+
+/* Individual list items */
+.incident-item {
+  padding: 1rem;
+  border-bottom: 1px solid #444; /* Subtle separator between items */
+}
+
+/* Remove the border from the last item if desired */
+.incident-item:last-child {
+  border-bottom: none;
+}
+
+/* Optional hover effect */
+.incident-item:hover {
+  background-color: #3a3a3a;
+}
